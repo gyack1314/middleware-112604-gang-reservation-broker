@@ -1,0 +1,14 @@
+{"at":0,"kind":"agent","record":{"id":"A","site":"lab","roles":["ref"],"formats":["v"],"slots":1,"can_read":["c1"]}}
+{"at":0,"kind":"agent","record":{"id":"B","site":"lab","roles":["test"],"formats":["v"],"slots":1,"can_read":[]}}
+{"at":1,"kind":"job","record":{"id":"j","roles":["ref","test"],"format":"v","priority":2,"latest":40,"site":"lab","can_pause":true}}
+{"at":2,"kind":"offer","record":{"job":"j","agent":"A","role":"ref","until":30}}
+{"at":2,"kind":"offer","record":{"job":"j","agent":"B","role":"test","until":30}}
+{"at":3,"kind":"launch","record":{"job":"j"}}
+{"at":3,"kind":"launched","record":{"job":"j","agent":"A"}}
+{"at":3,"kind":"launched","record":{"job":"j","agent":"B"}}
+{"at":4,"kind":"interrupt","record":{"job":"j"}}
+{"at":5,"kind":"paused","record":{"job":"j","agent":"A","checkpoint":"c1"}}
+{"at":5,"kind":"paused","record":{"job":"j","agent":"B","checkpoint":"c2"}}
+{"at":6,"kind":"inspect","record":{"job":"j"}}
+{"at":7,"kind":"decide","record":{"job":"j","action":"hold"}}
+{"at":8,"kind":"inspect","record":{"job":"j"}}
