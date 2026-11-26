@@ -1,0 +1,15 @@
+{"at":0,"kind":"agent","record":{"id":"A","site":"lab","roles":["ref"],"formats":["v"],"slots":1}}
+{"at":0,"kind":"agent","record":{"id":"B","site":"lab","roles":["test"],"formats":["v"],"slots":1}}
+{"at":1,"kind":"job","record":{"id":"low","roles":["ref","test"],"format":"v","priority":1,"latest":10,"site":"lab","can_pause":true}}
+{"at":2,"kind":"offer","record":{"job":"low","agent":"A","role":"ref","until":8}}
+{"at":2,"kind":"offer","record":{"job":"low","agent":"B","role":"test","until":8}}
+{"at":3,"kind":"launch","record":{"job":"low"}}
+{"at":3,"kind":"launched","record":{"job":"low","agent":"A"}}
+{"at":3,"kind":"launched","record":{"job":"low","agent":"B"}}
+{"at":4,"kind":"job","record":{"id":"urgent","roles":["ref","test"],"format":"v","priority":4,"latest":16,"site":"lab","can_pause":false}}
+{"at":5,"kind":"interrupt","record":{"job":"low"}}
+{"at":6,"kind":"paused","record":{"job":"low","agent":"A","checkpoint":"c1"}}
+{"at":7,"kind":"launch","record":{"job":"urgent"}}
+{"at":8,"kind":"restart","record":{}}
+{"at":9,"kind":"paused","record":{"job":"low","agent":"B","checkpoint":"c2"}}
+{"at":10,"kind":"inspect","record":{"job":"low"}}

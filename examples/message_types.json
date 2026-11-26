@@ -1,0 +1,12 @@
+[
+  "agent",
+  "inspect",
+  "interrupt",
+  "job",
+  "launch",
+  "launched",
+  "offer",
+  "paused",
+  "restart",
+  "resume"
+]

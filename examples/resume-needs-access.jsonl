@@ -1,0 +1,15 @@
+{"at":0,"kind":"agent","record":{"id":"A","site":"lab","roles":["ref"],"formats":["v"],"slots":1,"can_read":["same"]}}
+{"at":0,"kind":"agent","record":{"id":"B","site":"lab","roles":["test"],"formats":["v"],"slots":1,"can_read":["same"]}}
+{"at":1,"kind":"job","record":{"id":"old","roles":["ref","test"],"format":"v","priority":2,"latest":12,"site":"lab","can_pause":true}}
+{"at":2,"kind":"offer","record":{"job":"old","agent":"A","role":"ref","until":8}}
+{"at":2,"kind":"offer","record":{"job":"old","agent":"B","role":"test","until":8}}
+{"at":3,"kind":"launch","record":{"job":"old"}}
+{"at":3,"kind":"launched","record":{"job":"old","agent":"A"}}
+{"at":3,"kind":"launched","record":{"job":"old","agent":"B"}}
+{"at":4,"kind":"interrupt","record":{"job":"old"}}
+{"at":5,"kind":"paused","record":{"job":"old","agent":"A","checkpoint":"same"}}
+{"at":5,"kind":"paused","record":{"job":"old","agent":"B","checkpoint":"same"}}
+{"at":6,"kind":"agent","record":{"id":"B","site":"lab","roles":["test"],"formats":["v"],"slots":0,"can_read":["same"]}}
+{"at":7,"kind":"agent","record":{"id":"C","site":"lab","roles":["test"],"formats":["v"],"slots":1,"can_read":[]}}
+{"at":8,"kind":"resume","record":{"job":"old","checkpoint":"same"}}
+{"at":9,"kind":"inspect","record":{"job":"old"}}
